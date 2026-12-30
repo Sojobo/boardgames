@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T04:34:18.676Z",
+  "generated_at": "2026-12-30T04:25:18.209Z",
   "source": "BoardGameGeek XMLAPI2 /thing?stats=1",
   "games": [
     {
@@ -71,9 +71,9 @@
         "Variable Player Powers"
       ],
       "ratings": {
-        "average": 7.57856,
-        "bayesaverage": 7.11339,
-        "usersrated": 10877
+        "average": 7.57842,
+        "bayesaverage": 7.1133,
+        "usersrated": 10878
       },
       "bgg_url": "https://boardgamegeek.com/boardgame/155068",
       "note": ""
@@ -108,8 +108,8 @@
         "Variable Player Powers"
       ],
       "ratings": {
-        "average": 7.83149,
-        "bayesaverage": 6.60905,
+        "average": 7.83109,
+        "bayesaverage": 6.60883,
         "usersrated": 2536
       },
       "bgg_url": "https://boardgamegeek.com/boardgame/179803",
@@ -156,9 +156,9 @@
         "Variable Player Powers"
       ],
       "ratings": {
-        "average": 8.11376,
-        "bayesaverage": 7.8869,
-        "usersrated": 48585
+        "average": 8.11368,
+        "bayesaverage": 7.88685,
+        "usersrated": 48591
       },
       "bgg_url": "https://boardgamegeek.com/boardgame/205637",
       "note": ""
@@ -195,9 +195,9 @@
         "Variable Player Powers"
       ],
       "ratings": {
-        "average": 7.42313,
-        "bayesaverage": 6.68305,
-        "usersrated": 4701
+        "average": 7.42385,
+        "bayesaverage": 6.68357,
+        "usersrated": 4706
       },
       "bgg_url": "https://boardgamegeek.com/boardgame/281549",
       "note": "",
@@ -231,9 +231,9 @@
         "Voting"
       ],
       "ratings": {
-        "average": 6.5353,
-        "bayesaverage": 5.62178,
-        "usersrated": 490
+        "average": 6.53421,
+        "bayesaverage": 5.62192,
+        "usersrated": 491
       },
       "bgg_url": "https://boardgamegeek.com/boardgame/284665",
       "note": "",
@@ -279,9 +279,9 @@
         "Variable Set-up"
       ],
       "ratings": {
-        "average": 8.55684,
-        "bayesaverage": 8.38913,
-        "usersrated": 61629
+        "average": 8.55696,
+        "bayesaverage": 8.38921,
+        "usersrated": 61645
       },
       "bgg_url": "https://boardgamegeek.com/boardgame/224517",
       "note": ""
@@ -310,8 +310,8 @@
         "Worker Placement, Different Worker Types"
       ],
       "ratings": {
-        "average": 7.5214,
-        "bayesaverage": 5.95762,
+        "average": 7.52013,
+        "bayesaverage": 5.95729,
         "usersrated": 782
       },
       "bgg_url": "https://boardgamegeek.com/boardgame/415078",
@@ -391,9 +391,9 @@
         "Variable Set-up"
       ],
       "ratings": {
-        "average": 7.08923,
-        "bayesaverage": 6.89989,
-        "usersrated": 146262
+        "average": 7.08917,
+        "bayesaverage": 6.89974,
+        "usersrated": 146303
       },
       "bgg_url": "https://boardgamegeek.com/boardgame/13",
       "note": ""
@@ -427,9 +427,9 @@
         "Worker Placement"
       ],
       "ratings": {
-        "average": 7.26538,
-        "bayesaverage": 6.70594,
-        "usersrated": 5453
+        "average": 7.26542,
+        "bayesaverage": 6.70605,
+        "usersrated": 5454
       },
       "bgg_url": "https://boardgamegeek.com/boardgame/143515",
       "note": "",
@@ -464,9 +464,9 @@
         "Team-Based Game"
       ],
       "ratings": {
-        "average": 7.52164,
-        "bayesaverage": 7.4253,
-        "usersrated": 107091
+        "average": 7.52153,
+        "bayesaverage": 7.42521,
+        "usersrated": 107121
       },
       "bgg_url": "https://boardgamegeek.com/boardgame/178900",
       "note": ""
@@ -504,9 +504,9 @@
         "Worker Placement with Dice Workers"
       ],
       "ratings": {
-        "average": 7.59003,
-        "bayesaverage": 7.24457,
-        "usersrated": 13203
+        "average": 7.59029,
+        "bayesaverage": 7.24482,
+        "usersrated": 13204
       },
       "bgg_url": "https://boardgamegeek.com/boardgame/245638",
       "note": ""
@@ -544,9 +544,9 @@
         "Take That"
       ],
       "ratings": {
-        "average": 6.86608,
+        "average": 6.8662,
         "bayesaverage": 5.858,
-        "usersrated": 1129
+        "usersrated": 1130
       },
       "bgg_url": "https://boardgamegeek.com/boardgame/390422",
       "note": "",
@@ -586,9 +586,9 @@
         "Variable Player Powers"
       ],
       "ratings": {
-        "average": 7.50417,
-        "bayesaverage": 7.30997,
-        "usersrated": 35422
+        "average": 7.50416,
+        "bayesaverage": 7.30987,
+        "usersrated": 35426
       },
       "bgg_url": "https://boardgamegeek.com/boardgame/39463",
       "note": ""
@@ -621,9 +621,9 @@
         "Worker Placement, Different Worker Types"
       ],
       "ratings": {
-        "average": 7.72863,
-        "bayesaverage": 6.8005,
-        "usersrated": 3950
+        "average": 7.72922,
+        "bayesaverage": 6.80094,
+        "usersrated": 3955
       },
       "bgg_url": "https://boardgamegeek.com/boardgame/393429",
       "note": "",
@@ -708,9 +708,9 @@
         "Variable Player Powers"
       ],
       "ratings": {
-        "average": 8.07479,
-        "bayesaverage": 6.56075,
-        "usersrated": 2170
+        "average": 8.07377,
+        "bayesaverage": 6.56086,
+        "usersrated": 2173
       },
       "bgg_url": "https://boardgamegeek.com/boardgame/348220",
       "note": "",
@@ -740,9 +740,9 @@
         "Hidden Roles"
       ],
       "ratings": {
-        "average": 6.9013,
-        "bayesaverage": 6.14417,
-        "usersrated": 2161
+        "average": 6.89765,
+        "bayesaverage": 6.14296,
+        "usersrated": 2164
       },
       "bgg_url": "https://boardgamegeek.com/boardgame/262547",
       "note": ""
@@ -774,9 +774,9 @@
         "Take That"
       ],
       "ratings": {
-        "average": 6.75538,
-        "bayesaverage": 6.04266,
-        "usersrated": 2826
+        "average": 6.75555,
+        "bayesaverage": 6.04286,
+        "usersrated": 2828
       },
       "bgg_url": "https://boardgamegeek.com/boardgame/324413",
       "note": "",
@@ -816,9 +816,9 @@
         "Variable Set-up"
       ],
       "ratings": {
-        "average": 8.48333,
-        "bayesaverage": 7.34663,
-        "usersrated": 4675
+        "average": 8.48345,
+        "bayesaverage": 7.34699,
+        "usersrated": 4678
       },
       "bgg_url": "https://boardgamegeek.com/boardgame/367150",
       "note": "",
@@ -853,9 +853,9 @@
         "Take That"
       ],
       "ratings": {
-        "average": 6.06713,
-        "bayesaverage": 5.88483,
-        "usersrated": 43411
+        "average": 6.06706,
+        "bayesaverage": 5.88467,
+        "usersrated": 43432
       },
       "bgg_url": "https://boardgamegeek.com/boardgame/172225",
       "note": ""
@@ -893,9 +893,9 @@
         "Worker Placement"
       ],
       "ratings": {
-        "average": 7.35464,
-        "bayesaverage": 7.08193,
-        "usersrated": 23018
+        "average": 7.3548,
+        "bayesaverage": 7.08197,
+        "usersrated": 23027
       },
       "bgg_url": "https://boardgamegeek.com/boardgame/336986",
       "note": ""
@@ -1026,9 +1026,9 @@
         "Line Drawing"
       ],
       "ratings": {
-        "average": 6.05633,
+        "average": 6.05541,
         "bayesaverage": 5.50842,
-        "usersrated": 60
+        "usersrated": 61
       },
       "bgg_url": "https://boardgamegeek.com/boardgame/232224",
       "note": ""
@@ -1058,9 +1058,9 @@
         "Tile Placement"
       ],
       "ratings": {
-        "average": 7.30613,
-        "bayesaverage": 5.88569,
-        "usersrated": 844
+        "average": 7.30422,
+        "bayesaverage": 5.88606,
+        "usersrated": 846
       },
       "bgg_url": "https://boardgamegeek.com/boardgame/341027",
       "note": "",
@@ -1097,9 +1097,9 @@
         "Variable Player Powers"
       ],
       "ratings": {
-        "average": 7.4296,
-        "bayesaverage": 6.65328,
-        "usersrated": 3976
+        "average": 7.42897,
+        "bayesaverage": 6.65237,
+        "usersrated": 3983
       },
       "bgg_url": "https://boardgamegeek.com/boardgame/374595",
       "note": "",
@@ -1175,9 +1175,9 @@
         "Variable Set-up"
       ],
       "ratings": {
-        "average": 8.10413,
-        "bayesaverage": 7.78837,
-        "usersrated": 28731
+        "average": 8.10435,
+        "bayesaverage": 7.78853,
+        "usersrated": 28736
       },
       "bgg_url": "https://boardgamegeek.com/boardgame/285774",
       "note": ""
@@ -1209,8 +1209,8 @@
         "Variable Player Powers"
       ],
       "ratings": {
-        "average": 7.52719,
-        "bayesaverage": 7.16234,
+        "average": 7.52716,
+        "bayesaverage": 7.16231,
         "usersrated": 13768
       },
       "bgg_url": "https://boardgamegeek.com/boardgame/298047",
@@ -1311,9 +1311,9 @@
         "Trading"
       ],
       "ratings": {
-        "average": 5.0544,
+        "average": 5.05577,
         "bayesaverage": 5.36693,
-        "usersrated": 688
+        "usersrated": 689
       },
       "bgg_url": "https://boardgamegeek.com/boardgame/254617",
       "note": ""
@@ -1340,9 +1340,9 @@
         "Negotiation"
       ],
       "ratings": {
-        "average": 8.6201,
+        "average": 8.6104,
         "bayesaverage": 5.67562,
-        "usersrated": 166
+        "usersrated": 167
       },
       "bgg_url": "https://boardgamegeek.com/boardgame/438924",
       "note": "",
@@ -1373,9 +1373,9 @@
         "Push Your Luck"
       ],
       "ratings": {
-        "average": 7.37312,
-        "bayesaverage": 6.09963,
-        "usersrated": 1201
+        "average": 7.37167,
+        "bayesaverage": 6.09931,
+        "usersrated": 1203
       },
       "bgg_url": "https://boardgamegeek.com/boardgame/405923",
       "note": ""
@@ -1405,8 +1405,8 @@
         "Variable Player Powers"
       ],
       "ratings": {
-        "average": 7.49862,
-        "bayesaverage": 6.3104,
+        "average": 7.4989,
+        "bayesaverage": 6.31052,
         "usersrated": 1780
       },
       "bgg_url": "https://boardgamegeek.com/boardgame/342894",
@@ -1488,9 +1488,9 @@
         "Variable Set-up"
       ],
       "ratings": {
-        "average": 7.69878,
-        "bayesaverage": 7.16559,
-        "usersrated": 9942
+        "average": 7.69916,
+        "bayesaverage": 7.16575,
+        "usersrated": 9948
       },
       "bgg_url": "https://boardgamegeek.com/boardgame/291572",
       "note": ""
@@ -1531,9 +1531,9 @@
         "Variable Set-up"
       ],
       "ratings": {
-        "average": 7.50762,
-        "bayesaverage": 7.39802,
-        "usersrated": 137357
+        "average": 7.50749,
+        "bayesaverage": 7.39798,
+        "usersrated": 137380
       },
       "bgg_url": "https://boardgamegeek.com/boardgame/30549",
       "note": ""
@@ -1565,9 +1565,9 @@
         "Team-Based Game"
       ],
       "ratings": {
-        "average": 6.62479,
-        "bayesaverage": 6.16788,
-        "usersrated": 4222
+        "average": 6.6244,
+        "bayesaverage": 6.16772,
+        "usersrated": 4227
       },
       "bgg_url": "https://boardgamegeek.com/boardgame/312786",
       "note": ""
@@ -1732,9 +1732,9 @@
         "Variable Set-up"
       ],
       "ratings": {
-        "average": 7.74877,
-        "bayesaverage": 7.44382,
-        "usersrated": 23748
+        "average": 7.74898,
+        "bayesaverage": 7.44381,
+        "usersrated": 23752
       },
       "bgg_url": "https://boardgamegeek.com/boardgame/205896",
       "note": ""
@@ -1764,8 +1764,8 @@
         "Worker Placement, Different Worker Types"
       ],
       "ratings": {
-        "average": 7.32378,
-        "bayesaverage": 6.55676,
+        "average": 7.32481,
+        "bayesaverage": 6.55686,
         "usersrated": 3856
       },
       "bgg_url": "https://boardgamegeek.com/boardgame/360692",
@@ -1842,9 +1842,9 @@
         "Set Collection"
       ],
       "ratings": {
-        "average": 7.04004,
-        "bayesaverage": 6.89996,
-        "usersrated": 38364
+        "average": 7.03988,
+        "bayesaverage": 6.89981,
+        "usersrated": 38368
       },
       "bgg_url": "https://boardgamegeek.com/boardgame/157969",
       "note": ""
@@ -1879,9 +1879,9 @@
         "Victory Points as a Resource"
       ],
       "ratings": {
-        "average": 7.99288,
-        "bayesaverage": 6.84406,
-        "usersrated": 2829
+        "average": 7.99271,
+        "bayesaverage": 6.84419,
+        "usersrated": 2830
       },
       "bgg_url": "https://boardgamegeek.com/boardgame/23540",
       "note": "",
@@ -2147,9 +2147,9 @@
         "Voting"
       ],
       "ratings": {
-        "average": 7.60501,
+        "average": 7.60537,
         "bayesaverage": 6.63929,
-        "usersrated": 3355
+        "usersrated": 3358
       },
       "bgg_url": "https://boardgamegeek.com/boardgame/295293",
       "note": ""
@@ -2211,9 +2211,9 @@
         "Set Collection"
       ],
       "ratings": {
-        "average": 7.52234,
-        "bayesaverage": 7.39257,
-        "usersrated": 87513
+        "average": 7.52224,
+        "bayesaverage": 7.39252,
+        "usersrated": 87528
       },
       "bgg_url": "https://boardgamegeek.com/boardgame/14996",
       "note": ""
@@ -2249,9 +2249,9 @@
         "Traitor Game"
       ],
       "ratings": {
-        "average": 6.87053,
-        "bayesaverage": 5.70519,
-        "usersrated": 793
+        "average": 6.8773,
+        "bayesaverage": 5.70468,
+        "usersrated": 796
       },
       "bgg_url": "https://boardgamegeek.com/boardgame/403000",
       "note": ""
@@ -2329,9 +2329,9 @@
         "Take That"
       ],
       "ratings": {
-        "average": 6.21908,
-        "bayesaverage": 5.93982,
-        "usersrated": 12321
+        "average": 6.21883,
+        "bayesaverage": 5.9396,
+        "usersrated": 12328
       },
       "bgg_url": "https://boardgamegeek.com/boardgame/234190",
       "note": ""
@@ -2400,9 +2400,9 @@
         "Voting"
       ],
       "ratings": {
-        "average": 7.51843,
-        "bayesaverage": 6.4372,
-        "usersrated": 2388
+        "average": 7.51905,
+        "bayesaverage": 6.43776,
+        "usersrated": 2389
       },
       "bgg_url": "https://boardgamegeek.com/boardgame/315695",
       "note": "",
@@ -2439,9 +2439,9 @@
         "Worker Placement"
       ],
       "ratings": {
-        "average": 7.74821,
-        "bayesaverage": 7.19389,
-        "usersrated": 8511
+        "average": 7.74792,
+        "bayesaverage": 7.1936,
+        "usersrated": 8510
       },
       "bgg_url": "https://boardgamegeek.com/boardgame/224783",
       "note": ""
@@ -2480,9 +2480,9 @@
         "Variable Set-up"
       ],
       "ratings": {
-        "average": 8.554,
+        "average": 8.55391,
         "bayesaverage": 8.20172,
-        "usersrated": 25929
+        "usersrated": 25934
       },
       "bgg_url": "https://boardgamegeek.com/boardgame/115746",
       "note": ""
@@ -2621,9 +2621,9 @@
         "Variable Player Powers"
       ],
       "ratings": {
-        "average": 8.02341,
+        "average": 8.02319,
         "bayesaverage": 7.50802,
-        "usersrated": 11341
+        "usersrated": 11346
       },
       "bgg_url": "https://boardgamegeek.com/boardgame/227935",
       "note": "",
@@ -2657,8 +2657,8 @@
         "Role Playing"
       ],
       "ratings": {
-        "average": 7.67184,
-        "bayesaverage": 5.87786,
+        "average": 7.67108,
+        "bayesaverage": 5.87769,
         "usersrated": 659
       },
       "bgg_url": "https://boardgamegeek.com/boardgame/276997",
